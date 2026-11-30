@@ -1,6 +1,7 @@
-# Especificações internas e enunciado local (mantém o repositório apenas com README.md, src/ e docs/)
+# Especificações internas e enunciado local (mantém o repositório apenas com README.md e src/)
 .kiro/
 CRIATHON_MIPS_Enunciado.md
+README_ESTUDO_TEMPORARIO.md
 
 # Arquivos temporários de sistema e editores
 .DS_Store
