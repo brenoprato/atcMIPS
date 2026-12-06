@@ -117,7 +117,7 @@ Todos os casos abaixo são determinísticos e reproduzíveis no MARS GUI (`F3` �
 
 ## 5. Vídeo
 
-- **Link da demonstração (até 2 minutos):** *[A inserir após gravação]*
+- **Link da demonstração (até 2 minutos):** https://www.loom.com/share/06adcae2679e4fb09ee926d169f88abc
 
 ---
 
