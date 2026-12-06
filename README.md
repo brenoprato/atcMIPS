@@ -5,10 +5,11 @@
 - **Produto:** **ATC-MIPS** (*Air Traffic Control* — Controle de Tráfego Aéreo / Radar de Aproximação de Pista)
 - **Disciplina:** Arquitetura e Organização de Computadores (ICT-UNIFESP — Profa. Denise Stringhini)
 - **Integrantes:**
-  - **Breno Porto**
-  - **José Rubens**
-  - **Guilherme Bento**
-  - **Felipe Pereira**
+  - **Breno Porto Pinheiro do Prado | 185196**
+  - **José Rubens Freitas Pinheiro | 185232**
+  - **Guilherme Bento Ramos | 185226**
+  - **Felipe Pereira Silva | 188204**
+  - **Luís Fernando Giaquinto Zólio | 185241**
 
 **Objetivo:** Simular um setor de controle de aproximação aérea por turnos em **Terminal ASCII**, desenvolvido em **Assembly MIPS32** para o simulador **MARS**. O usuário atua como controlador de voo responsável por pousar **4 aeronaves** (`VO-101` a `VO-404`) em uma pista única (`1000 ft`, `00 NM`) em até **20 turnos**, sem colisões, invasão da pista sem autorização ou pane seca.
 
@@ -128,6 +129,7 @@ Todos os casos abaixo são determinísticos e reproduzíveis no MARS GUI (`F3` �
 | **José Rubens** | Apoio na definição das regras de aproximação/pouso, revisão de procedimentos MIPS, validação dos cenários de teste no MARS e revisão da documentação. |
 | **Guilherme Bento** | Apoio na lógica de controle de comandos, testes de entradas inválidas e situações limite (`00 NM`, pane seca e `TCAS!`) e revisão do código comentado. |
 | **Felipe Pereira** | Apoio na formatação da interface ASCII (radar e tabela), revisão de convenções de registradores/pilha e validação final dos casos de teste. |
+| **Luís Fernando** | Apoio na revisão das regras de arremetida e atualização de turnos, testes funcionais no MARS e revisão da documentação final. |
 
 ---
 
